@@ -1609,6 +1609,27 @@ Three independent Point Lobos dives, all 7/22, all green + heavy particulate des
 ## Just Get Wet reports — San Diego (pulled from justgetwet.com/blogs/dive-reports-and-conditions, 2026-07-17)
 Their reports are region-general ("San Diego" / "La Jolla"), not spot-specific.
 
+### Pull: last 2 weeks ending 2026-11-08 (reference only — NOT graded; no same-day tool captures for the back dates, so grading against a later tool read would be the stale-snapshot trap)
+| Date | JGW reported viz | Rating | Notes |
+|---|---|---|---|
+| 2026-11-08 | 35–40 ft | — | 75°F; 3–6 ft swell; Canyon line-diving + Marine Room; Cove sloshy (4–5 ft), MR calmer (2–3 ft). *Owner firsthand same day: MR reef 15–20; tool 6–9 → two-layer (clear canyon / murkier reef / tool under-called).* |
+| 2026-11-07 | 5–15 ft | Fair | — |
+| 2026-11-06 | ~10 ft | Poor | — |
+| 2026-11-05 | 5–10 ft | Poor | — |
+| 2026-11-04 | 10–15 ft | Fair | — |
+| 2026-11-03 | 30–40 ft | Excellent | — |
+| 2026-11-02 | ~15 ft | Fair | — |
+| 2026-11-01 | 10–15 ft | Fair | — |
+| 2026-10-31 | ~20 ft | Good | — |
+| 2026-10-30 | ~20 ft | Good | — |
+| 2026-10-29 | 15–20 ft | Good | — |
+| 2026-10-28 | 20–30 ft | Excellent | — |
+| 2026-10-26 | ~20 ft | Good | — |
+| 2026-10-25 | 15–20 ft | Good | — |
+
+> **Takeaway:** SD ran mostly Good-to-Excellent (15–40 ft) across the two weeks, with a short Nov 5–7 dip (5–10 ft) before cleaning back to 35–40 on Nov 8. This is the window the tool has been chronically **under-calling on the Marine Room** (held at 6–9 while the reef ran 10–20) — JGW's region-general numbers corroborate the owner's firsthand MR reads.
+
+### Pull: 2026-07-17
 | Date | JGW reported viz | Temp | Swell |
 |---|---|---|---|
 | 2026-07-16 | 8–15 ft (15–20 protected) | 69–70°F | — |
