@@ -499,3 +499,4 @@ capture_time_utc,frame_file,ntu,chl,sensor_time_utc,cam_viz_low_ft,cam_viz_high_
 20261218T180019Z,scripps_20261218T180019Z.jpg,0.475,0.381,2026-12-18T17:40:00Z,10,14,moderate,11,True
 20261218T215218Z,scripps_20261218T215218Z.jpg,1.177,0.471,2026-12-18T21:40:00Z,10,14,moderate,11,True
 20261219T010455Z,scripps_20261219T010455Z.jpg,,,,4,8,moderate,4,True
+20261219T172930Z,scripps_20261219T172930Z.jpg,1.445,0.649,2026-12-19T17:08:00Z,4,8,moderate,4,True
